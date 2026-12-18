@@ -1,0 +1,6 @@
+{
+  "name": "Petal Pop",
+  "description": "A cute pastel dress-up and makeup salon game featuring interactive vanity makeovers, boutique outfit styling, photo shoots, and a personal lookbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

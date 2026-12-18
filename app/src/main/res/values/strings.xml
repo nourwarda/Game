@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Petal Pop</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_stars">Stars</string>
+    <string name="cd_randomize">Randomize style</string>
+    <string name="cd_undo">Undo last change</string>
+    <string name="cd_reset">Reset makeup</string>
+    <string name="cd_save">Save look</string>
+    <string name="cd_sound">Toggle sound</string>
+    <string name="cd_doll">Styled character preview</string>
+    <string name="cd_delete">Delete look</string>
+</resources>
